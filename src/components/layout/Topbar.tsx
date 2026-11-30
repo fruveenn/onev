@@ -34,6 +34,15 @@ export function Topbar({ onMenu, onSearch }: TopbarProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-base/85 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-[1400px] items-center gap-3 px-4 sm:px-6 lg:px-9">
+        <a href="/" className="focus-ring flex shrink-0 items-center gap-2 rounded-lg" aria-label="ONEV home">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#F1ECE2] p-1 shadow-[0_0_18px_-8px_rgba(198,243,107,.75)]">
+            <img src="/logo-onev.png" alt="ONEV" className="h-full w-full object-contain" />
+          </span>
+          <span className="hidden text-[15px] font-bold tracking-[0.14em] text-ink sm:inline">
+            ONEV<span className="text-cyan">.</span>
+          </span>
+        </a>
+
         <button
           type="button"
           onClick={onMenu}
