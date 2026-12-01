@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Outlet } from 'react-router-dom'
 import { CommandPalette } from './CommandPalette'
+import { Copyright } from './Copyright'
 import { Sidebar } from './Sidebar'
 import { Topbar } from './Topbar'
 
@@ -31,6 +32,9 @@ export function AppShell() {
         <main className="mx-auto w-full max-w-[1400px] px-4 pb-20 pt-6 sm:px-6 lg:px-9 lg:pt-8">
           <Outlet />
         </main>
+        <footer className="mx-auto w-full max-w-[1400px] border-t border-line/70 px-4 pb-8 pt-5 text-[11px] text-slate-600 sm:px-6 lg:px-9">
+          <Copyright className="font-mono" />
+        </footer>
       </div>
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
     </div>
