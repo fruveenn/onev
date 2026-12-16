@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fruveenn/fruveenn/main/assets/onev-lockup-white.png" />
+    <img src="https://raw.githubusercontent.com/fruveenn/fruveenn/main/assets/onev-lockup-dark.png" alt="OneV" width="260" />
+  </picture>
+</p>
+
 # ONEV
 
 **One workspace. Every utility.** ONEV is a dark, fast developer-tools dashboard with 60 focused tools for generators, formatting, text, maths, unit/currency conversion, color, images, local encryption and small everyday workflows. Everything runs in the browser — no accounts, no uploads, no backend.
