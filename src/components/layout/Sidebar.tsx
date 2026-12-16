@@ -13,6 +13,7 @@ import { TOOLS } from '../../registry/tools'
 import { cn } from '../../lib/utils'
 import { useT } from '../../store/language'
 import { useWorkspace } from '../../store/workspace'
+import { OneVMark, OneVWordmark } from '../brand/OneVLogo'
 
 interface SidebarProps {
   open: boolean
@@ -46,11 +47,11 @@ export function Sidebar({ open, onClose, onSearch }: SidebarProps) {
       >
         <div className="flex h-16 shrink-0 items-center justify-between border-b border-line/70 px-5">
           <NavLink to="/" onClick={onClose} className="focus-ring flex items-center gap-2.5 rounded-lg">
-            <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-lg border border-cyan/20 shadow-[0_0_18px_-8px_rgba(198,243,107,.75)]">
-              <img src="/logo-onev.png" alt="ONEV" className="h-full w-full object-cover" />
+            <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-lg border border-cyan/20 bg-[#07050D] shadow-[0_0_18px_-8px_rgba(198,243,107,.75)]">
+              <OneVMark className="h-[22px] w-[22px]" />
             </span>
-            <span className="text-[17px] font-bold tracking-[0.16em] text-ink">
-              ONEV<span className="text-cyan">.</span>
+            <span className="flex items-center">
+              <OneVWordmark className="h-4 w-auto text-ink" />
             </span>
           </NavLink>
           <button

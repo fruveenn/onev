@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="onev-v" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#60A5FA"/><stop offset="0.48" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+    <radialGradient id="onev-tile-glow" cx="50%" cy="34%" r="78%">
+      <stop offset="0%" stop-color="#4C1D95" stop-opacity="0.8"/>
+      <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#05030A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#07050D"/>
+  <rect width="64" height="64" rx="14" fill="url(#onev-tile-glow)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <g transform="translate(12.8 13.2) scale(0.6)">
+    <path d="M8 12L12 8H21.25L31.25 35.5V55L8 12Z" fill="url(#onev-v)"/>
+    <path d="M56 12L52 8H42.75L32.75 35.5V55L56 12Z" fill="url(#onev-v)"/>
+  </g>
+</svg>

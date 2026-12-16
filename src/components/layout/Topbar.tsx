@@ -4,6 +4,7 @@ import { getCategory, isCategoryId } from '../../registry/categories'
 import { getTool, TOTAL_TOOLS } from '../../registry/tools'
 import { cn } from '../../lib/utils'
 import { useLanguage } from '../../store/language'
+import { OneVMark, OneVWordmark } from '../brand/OneVLogo'
 
 interface TopbarProps {
   onMenu: () => void
@@ -35,11 +36,11 @@ export function Topbar({ onMenu, onSearch }: TopbarProps) {
     <header className="sticky top-0 z-30 border-b border-line/70 bg-base/85 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-[1400px] items-center gap-3 px-4 sm:px-6 lg:px-9">
         <a href="/" className="focus-ring flex shrink-0 items-center gap-2 rounded-lg" aria-label="ONEV home">
-          <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-lg border border-cyan/20 shadow-[0_0_18px_-8px_rgba(198,243,107,.75)]">
-            <img src="/logo-onev.png" alt="ONEV" className="h-full w-full object-cover" />
+          <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-lg border border-cyan/20 bg-[#07050D] shadow-[0_0_18px_-8px_rgba(198,243,107,.75)]">
+            <OneVMark className="h-[22px] w-[22px]" />
           </span>
-          <span className="hidden text-[15px] font-bold tracking-[0.14em] text-ink sm:inline">
-            ONEV<span className="text-cyan">.</span>
+          <span className="hidden items-center sm:inline-flex">
+            <OneVWordmark className="h-3.5 w-auto text-ink" />
           </span>
         </a>
 
